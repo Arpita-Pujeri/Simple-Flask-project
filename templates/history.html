@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History</title>
+</head>
+<body>
+
+    <h2>Last 5 Calculations</h2>
+
+    <table border="1">
+        <tr>
+            <th>Number 1</th>
+            <th>Operation</th>
+            <th>Number 2</th>
+            <th>Result</th>
+        </tr>
+
+        {% for item in history %}
+        <tr>
+            <td>{{ item.num1 }}</td>
+            <td>{{ item.operation }}</td>
+            <td>{{ item.num2 }}</td>
+            <td>{{ item.result }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Go Back to Home</a>
+
+</body>
+</html>
